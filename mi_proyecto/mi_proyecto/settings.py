@@ -8,7 +8,7 @@ SECRET_KEY = "django-insecure-cambia-esta-clave-en-produccion"
 DEBUG = True
 ALLOWED_HOSTS = ["*"]
 
-ALLOWED_HOSTS = ['44.203.141.28', 'localhost']
+ALLOWED_HOSTS = ['44.201.139.33', 'localhost']
 
 # ─── APLICACIONES ────────────────────────────────────────────────────────────
 INSTALLED_APPS = [
