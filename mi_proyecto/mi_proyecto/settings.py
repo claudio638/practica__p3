@@ -1,4 +1,5 @@
 from pathlib import Path
+import os
 
 # ─── RUTAS BASE ──────────────────────────────────────────────────────────────
 BASE_DIR = Path(__file__).resolve().parent.parent
